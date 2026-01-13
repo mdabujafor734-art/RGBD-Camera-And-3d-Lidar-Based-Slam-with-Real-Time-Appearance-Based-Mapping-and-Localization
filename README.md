@@ -1,0 +1,2 @@
+# RGBD-Camera-And-3d-Lidar-Based-Slam-with-Real-Time-Appearance-Based-Mapping-and-Localization
+SLAM is essential in modern robotics, enabling autonomous operation in unknown environments where GPS is unreliable or unavailable. Advances in RGB-D cameras and 3D LiDAR allow dense 3D mapping, giving robots full spatial awareness beyond 2D planes, which is vital for complex tasks like vertical navigation and obstacle interaction.
